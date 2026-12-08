@@ -15,8 +15,9 @@ I build pipelines that turn scattered data into something people can actually us
 [![Tickstream dashboard](https://raw.githubusercontent.com/RuNoBi/tickstream/main/docs/media/walkthrough.gif)](https://tickstream.streamlit.app)
 
 Binance → Kafka (Redpanda) → Parquet lake → BigQuery → dbt → **[live dashboard](https://tickstream.streamlit.app)**.
-62.2M minute candles for 20 markets, 10 dbt models with 29 data tests, run daily on GitHub
-Actions on a zero-cost BigQuery sandbox. [Case study →](https://puttaradol.com/work/tickstream)
+62.2M minute candles for 20 markets, 11 dbt models with 29 data tests, run daily on GitHub
+Actions on a zero-cost BigQuery sandbox. [Case study →](https://puttaradol.com/work/tickstream) ·
+[Write-up: 62M rows on BigQuery's free tier →](https://puttaradol.com/writing/62m-rows-on-bigquery-free-tier)
 
 #### Other work
 
