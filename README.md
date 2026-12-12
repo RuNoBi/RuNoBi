@@ -21,7 +21,7 @@ About 62M minute candles for 20 markets, 11 dbt models with 29 data tests, rebui
 
 | Project | What it is |
 |---|---|
-| [UBE ELT platform](https://puttaradol.com/work/ube-elt-platform) · [infra repo](https://github.com/RuNoBi/elt-infra-bootstrap) | Internship: a warehouse and data marts that took data retrieval from ~10 minutes to 0.1–3 seconds (Airbyte, dbt, Airflow, PostgreSQL) |
+| [UBE ELT platform](https://puttaradol.com/work/ube-elt-platform) · [infra repo](https://github.com/RuNoBi/elt-infra-bootstrap) | Internship: a warehouse and data marts that took data retrieval from ~10 minutes to 0.1–3 seconds (Airbyte, dbt, Airflow, PostgreSQL), plus a RAG chatbot (Gemini API + vector database) for plain-language questions |
 | [City Issue Breach Predictor](https://github.com/RuNoBi/city-issue-breach-predictor) | Which of Bangkok's 700K+ citizen reports will miss their SLA: a feature pipeline and 5 ML models compared |
 | [Retail ETL on Databricks](https://github.com/RuNoBi/retail-etl-azure-databricks) | Practice project from the CP Axtra trainee programme: PySpark + Delta Lake ETL |
 | [Olist retail analytics](https://github.com/RuNoBi/retail-analytics-olist-databricks) | Practice project from the CP Axtra trainee programme: e-commerce analysis on Databricks |
